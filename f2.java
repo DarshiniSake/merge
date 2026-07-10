@@ -1,2 +1,1 @@
-f2.java code 
-
+f2 code created
